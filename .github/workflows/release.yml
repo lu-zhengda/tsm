@@ -62,6 +62,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: tsm-${{ matrix.target }}
+          retention-days: 1
           path: tsm-${{ matrix.target }}.*
 
   release:
